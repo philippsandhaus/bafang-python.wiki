@@ -10,35 +10,21 @@ Baudrate: 1200,8,N,1
 
 ## Response (description):
 
-00: 51 
-
-01: 10
-
-02-05: Manufacturer in ASCII (48 5A 58 54 -> HZXT)
-
-06-09: Model in ASCII (53 5A 5A 36 -> SZZ6)
-
-10-11: HW Version in ASCII {10}.{11} (32 32 -> 2.2)
-
-12-15: FW Version in ASCII {12}.{13}.{14}.{15} (32 30 31 31 -> 2.0.1.1)
-
-16: Voltage
-
-	00: 24V (18-22)
-
-	01: 36V (28-32)
-
-	02: 48V (38-43)
-
-	03: 60V (48-55)
-
-	04: 24V-48V (18-43)
-
-	else: 24V-60V (18-55)
-
-17: Max Current (14 -> 20)
-
-18: Checksum ? (1B)
+* 00: 51 
+* 01: 10
+* 02-05: Manufacturer in ASCII (48 5A 58 54 -> HZXT)
+* 06-09: Model in ASCII (53 5A 5A 36 -> SZZ6)
+* 10-11: HW Version in ASCII {10}.{11} (32 32 -> 2.2)
+* 12-15: FW Version in ASCII {12}.{13}.{14}.{15} (32 30 31 31 -> 2.0.1.1)
+* 16: Voltage
+    * 00: 24V (18-22)
+    * 01: 36V (28-32)
+    * 02: 48V (38-43)
+    * 03: 60V (48-55)
+    * 04: 24V-48V (18-43)
+    * else: 24V-60V (18-55)
+* 17: Max Current (14 -> 20)
+* 18: Checksum ? (1B)
 
 
 # Command: Read Basic
