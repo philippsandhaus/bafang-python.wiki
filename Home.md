@@ -3,12 +3,12 @@ Welcome to the bafang-python wiki! This page is a description of the reverse-eng
 Baudrate: 1200,8,N,1
 
 
-# Command Connect
+## Command: Connect
 **Send:** 11 51 04 B0 05  (05 = (51 + 04 + B0) MOD 256)
 
 **Response:** 51 10 48 5A 58 54 53 5A 5A 36 32 32 32 30 31 31 01 14 1B
 
-## Response (description):
+### Response (description):
 
 * 00: 51 
 * 01: 10
@@ -27,13 +27,13 @@ Baudrate: 1200,8,N,1
 * 18: Checksum ? (1B)
 
 
-# Command: Read Basic
+## Command: Read Basic
 
 **Send:** 11 52
 
 **Response:** 52 18 1F 0F 00 1C 25 2E 37 40 49 52 5B 64 64 64 64 64 64 64 64 64 64 64 34 01 DF
 
-## Response (description):
+### Response (description):
 
 * 00: 52 
 * 01: 18 
@@ -87,11 +87,11 @@ Edit22.Text:=inttostr(t);
 
 * 26: Checksum? DF
 
-# Command Read Pedal
+## Command: Read Pedal
 **Send:** 11 53
 **Response:** 53 0B 03 FF FF 64 06 14 0A 19 08 14 14 27
 
-## Response (description):
+### Response (description):
 * 00: 53 
 * 01: 0B 
 * 02: Pedal Type (03)
@@ -122,11 +122,11 @@ Edit22.Text:=inttostr(t);
 * 12: Keep Current in % (14 -> 20)
 * 13: Checksum ? (27)
 
-# Command Read Throttle
+## Command: Read Throttle
 **Send:** 11 54
 **Response:** 54 06 0B 23 00 03 14 AC
 
-## Response (description):
+### Response (description):
 * 00: 54
 * 01: 06
 * 02: Start Voltage *100mv (0B -> 11)
@@ -142,11 +142,11 @@ Edit22.Text:=inttostr(t);
     * FF: By Display's Command
 * 07: Start Current in % (AC ?????)
 	
-# Command: Set Basic
+## Command: Set Basic
 **Send:** ????
 **Response:** 52 24
 
-## Response (description):
+### Response (description):
 * 00: 52
 * 01: Result Code
     * 00: Low Battery Protect Setting Error
