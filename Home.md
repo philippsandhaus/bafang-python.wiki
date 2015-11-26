@@ -5,55 +5,98 @@ Baudrate: 1200,8,N,1
 
 # Command Connect
 **Send:** 11 51 04 B0 05  (05 = (51 + 04 + B0) MOD 256)
+
 **Response:** 51 10 48 5A 58 54 53 5A 5A 36 32 32 32 30 31 31 01 14 1B
 
 ## Response (description):
+
 00: 51 
+
 01: 10
+
 02-05: Manufacturer in ASCII (48 5A 58 54 -> HZXT)
+
 06-09: Model in ASCII (53 5A 5A 36 -> SZZ6)
+
 10-11: HW Version in ASCII {10}.{11} (32 32 -> 2.2)
+
 12-15: FW Version in ASCII {12}.{13}.{14}.{15} (32 30 31 31 -> 2.0.1.1)
+
 16: Voltage
+
 	00: 24V (18-22)
+
 	01: 36V (28-32)
+
 	02: 48V (38-43)
+
 	03: 60V (48-55)
+
 	04: 24V-48V (18-43)
+
 	else: 24V-60V (18-55)
+
 17: Max Current (14 -> 20)
+
 18: Checksum ? (1B)
 
 
 # Command: Read Basic
+
 **Send:** 11 52
+
 **Response:** 52 18 1F 0F 00 1C 25 2E 37 40 49 52 5B 64 64 64 64 64 64 64 64 64 64 64 34 01 DF
 
 ## Response (description):
+
 00: 52 
+
 01: 18 
+
 02: Low Battery Protect (V) (1F -> 31)
+
 03: Limited Current (A) (0F -> 15) 
+
 04: Limit Current (%) Assist0 (00 -> 0) 
+
 05: Limit Current (%) Assist1 (1C -> 28) 
+
 06: Limit Current (%) Assist2 (25 -> 37)
+
 07: Limit Current (%) Assist3 (2E -> 46) 
+
 08: Limit Current (%) Assist4 (37 -> 55)
+
 09: Limit Current (%) Assist5 (40 -> 64)
+
 10: Limit Current (%) Assist6 (49 -> 75) 
+
 11: Limit Current (%) Assist7 (52 -> 82) 
+
 12: Limit Current (%) Assist8 (5B -> 91) 
+
 13: Limit Current (%) Assist9 (64 -> 100) 
+
 14: Limit Speed (%) Assist0 (64 -> 100) 
+
 15: Limit Speed (%) Assist1 (64 -> 100) 
+
 16: Limit Speed (%) Assist2 (64 -> 100) 
+
 17: Limit Speed (%) Assist3 (64 -> 100) 
+
 18: Limit Speed (%) Assist4 (64 -> 100)
+
 19: Limit Speed (%) Assist5 (64 -> 100)
+
 20: Limit Speed (%) Assist6 (64 -> 100) 
+
 21: Limit Speed (%) Assist7 (64 -> 100)
+
 22: Limit Speed (%) Assist8 (64 -> 100)
+
 23: Limit Speed (%) Assist9 (64 -> 100)
+
 24: Wheel Diameter (Inch) (34 -> 52) 
 	10-1E: Diameter in Inch
 s:=redata[24];
